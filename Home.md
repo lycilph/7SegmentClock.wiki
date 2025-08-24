@@ -7,6 +7,8 @@ Links:
 
 Questions
 * Find out if things should run on 3,3v or 5v?
+  * ESP32 is 3,3v
+  * Does the stepper driver board work with 3,3v signals from the esp32?
 * Which magnets to use?
 
 BOM:
