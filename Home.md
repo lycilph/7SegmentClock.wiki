@@ -15,6 +15,7 @@ Questions
 BOM:
 * Stepper motors (+ drivers) 28BYJ-48
 * ESP32
+* Decoupling capacitors...
 * Homing
   * Rotation encoder: AS5600
   * Digital hall effect sensor: A3144
