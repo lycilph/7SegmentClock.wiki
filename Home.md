@@ -15,7 +15,10 @@ Questions
 BOM:
 * Stepper motors (+ drivers) 28BYJ-48
 * ESP32
-* Rotation encoder: AS5600
+* Homing
+  * Rotation encoder: AS5600
+  * Digital hall effect sensor: A3144
+* RTC (real time clock module)
 * Bearings
 * GPIO expanders
 * USB power plug
