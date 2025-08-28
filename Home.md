@@ -17,6 +17,7 @@ BOM:
 * ESP32
 * Decoupling capacitors...
 * Maybe a solonoid for a colon between hours and minutes
+* Libricant for pla plastic...
 * Homing
   * Rotation encoder: AS5600
   * Digital hall effect sensor: A3144
