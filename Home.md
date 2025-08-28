@@ -16,6 +16,7 @@ BOM:
 * Stepper motors (+ drivers) 28BYJ-48
 * ESP32
 * Decoupling capacitors...
+* Maybe a solonoid for a colon between hours and minutes
 * Homing
   * Rotation encoder: AS5600
   * Digital hall effect sensor: A3144
