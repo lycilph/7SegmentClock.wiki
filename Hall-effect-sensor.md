@@ -1,0 +1,1 @@
+[Info](https://www.allelcoelec.com/blog/A-Guide-to-the-A3144-Magnetic-Hall-Effect-Sensor.html?srsltid=AfmBOop1XemOOOlStpaEBtDyV9qprYxnWUjhG2sllETS2dXEBZmfwK3c)
