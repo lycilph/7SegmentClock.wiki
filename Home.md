@@ -6,6 +6,9 @@ Links:
   * It’s 126mm tall, 60mm wide, 90mm deep
 * AS5600 info: https://github.com/RobTillaart/AS5600
 
+General links:
+* ESP32 info: https://www.espboards.dev/esp32/esp32-s3-super-mini/
+
 Questions
 * Find out if things should run on 3,3v or 5v?
   * ESP32 is 3,3v
