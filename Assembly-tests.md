@@ -1,0 +1,9 @@
+Taking things easy, and test 1 thing at a time
+
+* ESP32 - Blink led (tests programming the board) - DONE
+* Motor test (hook up the motor and turn it) - DONE
+* PCF8587 LED test (test communication with the PCF8575)
+* PCF8575 A3144 test (tests the hall sensor)
+* PCF8575 Motor test
+* PCF8575 Motor and A3144 test
+* Drive segment test (full module test)
