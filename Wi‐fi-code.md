@@ -1,3 +1,4 @@
+```
 #include <WiFi.h>
 #include <WebServer.h>
 #include <Preferences.h>
@@ -131,6 +132,8 @@ void handleSave() {
 
 void handleRescan() {
   // Simply redirect back to root, which will re-scan
+
   server.sendHeader("Location", "/", true);
   server.send(302, "text/plain", "");
 }
+```
