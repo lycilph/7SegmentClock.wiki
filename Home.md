@@ -10,6 +10,9 @@ General links:
 * ESP32 info: https://www.espboards.dev/esp32/esp32-s3-super-mini/
 * DC-DC converters: https://labitat.dk/wiki/Small_DC-DC_converters
 
+Code:
+* OTA updating on esp32: https://randomnerdtutorials.com/esp32-ota-elegantota-arduino/
+
 Questions
 * Find out if things should run on 3,3v or 5v?
   * ESP32 is 3,3v
