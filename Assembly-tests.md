@@ -8,3 +8,9 @@ Taking things easy, and test 1 thing at a time
 * PCF8575 Motor test - DONE
 * PCF8575 Motor and A3144 test
 * Drive segment test (full module test)
+
+Master Module
+* RTC Test
+* Switch for mode selection (normal/testing)
+  * Normal mode: Button = homing
+  * Test mode: Button = inc all digits?
