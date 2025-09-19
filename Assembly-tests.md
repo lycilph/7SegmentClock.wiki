@@ -11,6 +11,7 @@ Taking things easy, and test 1 thing at a time
 
 Master Module
 * RTC Test
+* PCA9306 level shifter test
 * Switch for mode selection (normal/testing)
   * Normal mode: Button = homing
   * Test mode: Button = inc all digits?
