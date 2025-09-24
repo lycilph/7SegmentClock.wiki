@@ -7,6 +7,6 @@ Welcome to the 7SegmentClock wiki. This project is an electromechanical 7-segmen
 - Similar project (split-flap): https://www.instructables.com/Split-Flap-Display-3D-Printed-Modular-Compact-Encl/
 
 # Sections
-- Mechanical (3D printing and so on)
+- [Mechanical](Mechanical) (3D printing and so on)
 - [Electronics](Electronics)
 - Software/Firmware
