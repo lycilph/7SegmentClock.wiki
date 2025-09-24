@@ -5,6 +5,7 @@ Links:
 * Reddit: https://www.reddit.com/r/3Dprinting/comments/1mjy50h/i_designed_built_an_electromechanical_7segment/
   * It’s 126mm tall, 60mm wide, 90mm deep
 * AS5600 info: https://github.com/RobTillaart/AS5600
+* Similar project (but split-flap): https://www.instructables.com/Split-Flap-Display-3D-Printed-Modular-Compact-Encl/
 
 General links:
 * ESP32 info: https://www.espboards.dev/esp32/esp32-s3-super-mini/
