@@ -8,5 +8,5 @@ Welcome to the 7SegmentClock wiki. This project is an electromechanical 7-segmen
 
 # Sections
 - Mechanical (3D printing and so on)
-- Electrical
+- [Electronics](Electronics)
 - Software/Firmware
