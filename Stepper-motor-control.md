@@ -1,1 +1,0 @@
-[Link](https://lastminuteengineers.com/28byj48-stepper-motor-arduino-tutorial/)
