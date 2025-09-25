@@ -13,4 +13,4 @@ Welcome to the 7SegmentClock wiki. This project is an electromechanical 7-segmen
 - [Mechanical](Mechanical) (3D printing and so on)
 - [Electronics](Electronics)
 - [Software/Firmware](Software)
-
+- [Testing](Assembly-tests)
