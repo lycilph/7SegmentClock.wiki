@@ -6,7 +6,11 @@ Welcome to the 7SegmentClock wiki. This project is an electromechanical 7-segmen
   - Physical size: **126 mm tall × 60 mm wide × 90 mm deep**
 - Similar project (split-flap): https://www.instructables.com/Split-Flap-Display-3D-Printed-Modular-Compact-Encl/
 
+# Files etc.
+* [Mechanical Clock Wiring Guide (claude).pdf](https://github.com/user-attachments/files/22532442/Mechanical.Clock.Wiring.Guide.claude.pdf)
+
 # Sections
 - [Mechanical](Mechanical) (3D printing and so on)
 - [Electronics](Electronics)
 - [Software/Firmware](Software)
+
