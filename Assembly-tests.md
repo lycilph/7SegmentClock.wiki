@@ -10,8 +10,9 @@ Taking things easy, and test 1 thing at a time
 * Drive segment test (full module test)
 
 Master Module
-* RTC Test
-* PCA9306 level shifter test
+* RTC Test - DONE
+* PCA9306 level shifter test - FAILED (PCA is shorted somehow)
+* Generic i2c level shifter - DONE
 * Switch for mode selection (normal/testing)
   * Normal mode: Button = homing
   * Test mode: Button = inc all digits?
